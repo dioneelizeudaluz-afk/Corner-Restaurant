@@ -7,11 +7,11 @@ export default function BottomNav() {
   const { setIsCartOpen } = useCart();
 
   const links = [
-    { path: '/', label: 'Home', icon: Home },
+    { path: '/', label: 'Inicio', icon: Home },
     { path: '/menu', label: 'Menu', icon: UtensilsCrossed },
-    { action: 'cart', label: 'Order Online', icon: ShoppingBag },
-    { path: '/agendar', label: 'Reservations', icon: Calendar },
-    { path: '/contactar', label: 'More', icon: MoreHorizontal },
+    { action: 'cart', label: 'Pedir Online', icon: ShoppingBag },
+    { path: '/agendar', label: 'Reservas', icon: Calendar },
+    { path: '/contactar', label: 'Mais', icon: MoreHorizontal },
   ];
 
   return (
