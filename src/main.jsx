@@ -14,4 +14,6 @@ if (rootElement) {
       </BrowserRouter>
     </React.StrictMode>
   );
+} else {
+  document.body.innerHTML = '<p style="color:white;padding:20px">Erro: elemento root nao encontrado.</p>';
 }
