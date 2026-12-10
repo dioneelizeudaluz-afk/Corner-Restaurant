@@ -7,10 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        'brand-dark': '#121212',
-        'brand-gray': '#1E1E1E',
-        'brand-light': '#F5F5F5',
-        'brand-gold': '#D4AF37',
+        'brand-dark': '#0A0A0A',
+        'brand-gray': '#1A1A1A',
+        'brand-light': '#FAFAFA',
+        'brand-border': '#333333',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
