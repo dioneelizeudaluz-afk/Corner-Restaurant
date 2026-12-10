@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { RESTAURANT_INFO } from '../lib/constants';
 
 export default function Home() {
   return (
