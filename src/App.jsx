@@ -13,6 +13,7 @@ export default function App() {
         <Route path="menu" element={<Menu />} />
         <Route path="agendar" element={<Booking />} />
         <Route path="contactar" element={<Contact />} />
+        <Route path="*" element={<Home />} />
       </Route>
     </Routes>
   );
