@@ -18,7 +18,7 @@ export const RESTAURANT_INFO = {
 };
 
 export const MENU_CATEGORIES = [
-  { id: 'all', label: 'All Menu', icon: 'UtensilsCrossed' },
+  { id: 'all', label: 'Todo o Menu', icon: 'UtensilsCrossed' },
   { id: 'Trinchaf de Alcatra', label: 'Trinchaf', icon: 'Beef' },
   { id: 'Carnes e Grelhados', label: 'Carnes', icon: 'Flame' },
   { id: 'Mariscos', label: 'Mariscos', icon: 'Fish' },
@@ -34,7 +34,7 @@ export const MENU_ITEMS = [
     name: 'Trinchaf de Alcatra',
     description: 'Corte nobre de alcatra grelhada no ponto perfeito, acompanhada de batata frita rustica e legumes salteados.',
     image: 'https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop',
-    badge: 'BESTSELLER',
+    badge: 'MAIS VENDIDO',
     rating: 4.9
   },
   {
@@ -43,7 +43,7 @@ export const MENU_ITEMS = [
     name: 'Costeletas de Cordeiro',
     description: 'Costeletas tenras marinadas em ervas aromaticas, servidas com molho de menta.',
     image: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=800&auto=format&fit=crop',
-    badge: 'CHEF PICK',
+    badge: 'ESCOLHA DO CHEF',
     rating: 4.8
   },
   {
