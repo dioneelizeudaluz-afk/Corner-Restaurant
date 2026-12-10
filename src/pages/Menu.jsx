@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { MENU_CATEGORIES, MENU_ITEMS } from '../lib/constants';
+import { MENU_CATEGORIES, MENU_ITEMS } from '../lib/constants.js';
 
 export default function Menu() {
   const [activeCategory, setActiveCategory] = useState('Todos');
