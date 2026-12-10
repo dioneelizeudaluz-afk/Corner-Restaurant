@@ -2,16 +2,18 @@ import { Outlet } from 'react-router-dom';
 import Header from './Header';
 import BottomNav from './BottomNav';
 import Footer from './Footer';
+import CartDrawer from '../cart/CartDrawer';
 
 export default function Layout() {
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#0A0A0A' }}>
+    <div className="flex flex-col min-h-screen bg-brand-dark">
       <Header />
-      <main style={{ flexGrow: 1, paddingTop: '70px' }}>
+      <main className="flex-grow">
         <Outlet />
       </main>
       <Footer />
       <BottomNav />
+      <CartDrawer />
     </div>
   );
 }
