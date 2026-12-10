@@ -10,14 +10,14 @@ export default function Header() {
     <header className="bg-brand-dark sticky top-0 z-40 border-b border-brand-border">
       <div className="max-w-7xl mx-auto px-4">
         {/* Top Row */}
-        <div className="flex items-center justify-between py-4">
+        <div className="flex items-center justify-between py-3">
           <button className="text-white p-1" aria-label="Menu lateral">
             <Menu size={24} />
           </button>
           
           <Link to="/" className="flex flex-col items-center text-center">
-            <Logo size={45} />
-            <span className="font-serif text-sm font-bold tracking-widest text-white mt-1">
+            <Logo size={55} />
+            <span className="font-serif text-sm font-bold tracking-widest text-white mt-1.5">
               +258 CORNER
             </span>
             <span className="text-[8px] tracking-[0.3em] text-brand-gold uppercase">
@@ -41,7 +41,7 @@ export default function Header() {
         </div>
 
         {/* Search Row */}
-        <div className="pb-4 flex gap-2">
+        <div className="pb-3 flex gap-2">
           <div className="relative flex-grow">
             <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
               <Search size={18} className="text-gray-400" />
