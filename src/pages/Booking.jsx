@@ -1,6 +1,5 @@
 import { useState } from 'react';
-import { MENU_ITEMS } from '../lib/constants';
-import { CheckCircle2 } from 'lucide-react';
+import { MENU_ITEMS } from '../lib/constants.js';
 
 export default function Booking() {
   const [formData, setFormData] = useState({
@@ -57,7 +56,6 @@ export default function Booking() {
     // Aqui seria enviado para WhatsApp ou API
     setShowSummary(false);
     setFormData({ name: '', phone: '', date: '', time: '', guests: '2', meals: [], notes: '' });
-    alert('Solicitacao de agendamento registada localmente. A integracao externa sera ativada em breve.');
   };
 
   if (showSummary) {
