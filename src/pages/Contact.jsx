@@ -1,4 +1,4 @@
-import { RESTAURANT_INFO } from '../lib/constants';
+import { RESTAURANT_INFO } from '../lib/constants.js';
 import { MapPin, Clock, Star, MessageCircle, Phone } from 'lucide-react';
 
 export default function Contact() {
