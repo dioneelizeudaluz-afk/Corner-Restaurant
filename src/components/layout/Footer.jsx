@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-10">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
-            <Logo size={60} />
+            <Logo size={70} />
             <h3 className="text-white font-serif text-base font-bold mt-3 mb-1">+258 CORNER RESTAURANT</h3>
             <p className="text-gray-500 text-xs mb-4">
               Sabores especiais, momentos inesqueciveis.
