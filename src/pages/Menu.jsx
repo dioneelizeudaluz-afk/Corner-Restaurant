@@ -9,23 +9,23 @@ export default function Menu() {
     : MENU_ITEMS.filter(item => item.category === activeCategory);
 
   return (
-    <div className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto min-h-screen">
-      <div className="text-center mb-12">
-        <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">O Nosso Menu</h1>
-        <p className="text-gray-400 max-w-2xl mx-auto">
-          Uma selecao cuidadosa de pratos preparados com ingredientes frescos e paixao pela gastronomia.
+    <div className="py-12 px-4 max-w-7xl mx-auto min-h-screen">
+      <div className="text-center mb-8">
+        <h1 className="text-3xl md:text-4xl font-serif font-bold text-white mb-2">O Nosso Menu</h1>
+        <p className="text-gray-400 text-sm max-w-xl mx-auto">
+          Uma selecao cuidadosa de pratos preparados com ingredientes frescos.
         </p>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-2 mb-12">
+      <div className="flex flex-wrap justify-center gap-2 mb-8">
         {MENU_CATEGORIES.map((category) => (
           <button
             key={category}
             onClick={() => setActiveCategory(category)}
-            className={`px-4 py-2 rounded-full text-sm font-medium transition-colors duration-300 ${
+            className={`px-4 py-2 rounded-full text-xs font-medium transition-colors duration-200 border ${
               activeCategory === category
-                ? 'bg-brand-gold text-brand-dark'
-                : 'bg-brand-gray text-gray-300 hover:text-white hover:bg-white/10'
+                ? 'bg-white text-black border-white'
+                : 'bg-transparent text-gray-300 border-gray-600 hover:border-white'
             }`}
           >
             {category}
@@ -33,23 +33,21 @@ export default function Menu() {
         ))}
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {filteredItems.map((item) => (
-          <div key={item.id} className="bg-brand-gray rounded-lg overflow-hidden border border-white/5 group">
-            <div className="h-64 overflow-hidden">
+          <div key={item.id} className="rounded-lg overflow-hidden border border-gray-800">
+            <div className="h-56 overflow-hidden">
               <img
                 src={item.image}
                 alt={item.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover"
                 loading="lazy"
               />
             </div>
-            <div className="p-6">
-              <div className="flex justify-between items-start mb-2">
-                <h3 className="text-xl font-serif font-bold text-white">{item.name}</h3>
-              </div>
-              <p className="text-sm text-brand-gold mb-3">{item.category}</p>
-              <p className="text-gray-400 text-sm line-clamp-3">{item.description}</p>
+            <div className="p-4" style={{ backgroundColor: '#1A1A1A' }}>
+              <h3 className="text-lg font-serif font-bold text-white mb-1">{item.name}</h3>
+              <p className="text-xs text-gray-400 mb-2 uppercase tracking-wide">{item.category}</p>
+              <p className="text-gray-400 text-sm line-clamp-2">{item.description}</p>
             </div>
           </div>
         ))}
