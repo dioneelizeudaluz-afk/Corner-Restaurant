@@ -1,60 +1,85 @@
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import CategoryBar from '../components/menu/CategoryBar';
+import DishCard from '../components/menu/DishCard';
+import { MENU_ITEMS } from '../lib/constants';
+import { useState } from 'react';
 
 export default function Home() {
+  const [activeCategory, setActiveCategory] = useState('all');
+
+  const popularItems = activeCategory === 'all' 
+    ? MENU_ITEMS.slice(0, 3) 
+    : MENU_ITEMS.filter(i => i.category === activeCategory).slice(0, 3);
+
   return (
-    <div className="w-full">
-      <section className="relative flex items-center justify-center" style={{ height: '70vh', minHeight: '500px' }}>
-        <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1920&auto=format&fit=crop"
-            alt="Ambiente do restaurante"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0" style={{ backgroundColor: 'rgba(10,10,10,0.75)' }}></div>
-        </div>
-        
-        <div className="relative z-10 text-center px-4 max-w-3xl mx-auto mt-10">
-          <h1 className="text-3xl md:text-5xl font-serif font-bold text-white mb-6 leading-tight">
-            Sabores especiais, momentos inesqueciveis.
-          </h1>
-          <p className="text-base md:text-lg text-gray-300 mb-8 max-w-xl mx-auto">
-            Descubra uma experiencia gastronomica unica no coracao da Polana. Ingredientes frescos, cortes premium e um ambiente acolhedor.
-          </p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link
-              to="/menu"
-              className="px-8 py-3 rounded-full font-bold transition-colors duration-300"
-              style={{ backgroundColor: '#FAFAFA', color: '#0A0A0A' }}
-            >
-              Explorar Menu
-            </Link>
+    <div className="w-full pb-8">
+      {/* Hero Banner */}
+      <section className="px-4 pt-4">
+        <div className="relative rounded-2xl overflow-hidden h-64 sm:h-80 flex items-center bg-brand-green">
+          <div className="absolute inset-0 z-0">
+            <img
+              src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1000&auto=format&fit=crop"
+              alt="Prato em destaque"
+              className="w-full h-full object-cover opacity-60"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-brand-green via-brand-green/80 to-transparent"></div>
+          </div>
+          
+          <div className="relative z-10 px-6 sm:px-10 max-w-[60%] sm:max-w-sm">
+            <p className="text-brand-gold font-serif italic text-sm sm:text-base mb-1">Good Food</p>
+            <h1 className="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight mb-2">
+              GOOD FOOD.<br/>GOOD MOOD.<br/>
+              <span className="text-brand-gold">GREAT MEMORIES.</span>
+            </h1>
+            <p className="text-gray-300 text-xs sm:text-sm mb-4 hidden sm:block">
+              Fresh ingredients, unique flavors and unforgettable experiences.
+            </p>
             <Link
               to="/agendar"
-              className="px-8 py-3 rounded-full font-bold transition-colors duration-300 border-2 border-white text-white hover:bg-white hover:text-black"
+              className="inline-flex items-center gap-2 bg-brand-gold text-black px-5 py-2 rounded-full text-xs sm:text-sm font-bold"
             >
-              Agendar Visita
+              BOOK A TABLE
+              <ArrowRight size={14} />
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="py-16 px-4 max-w-7xl mx-auto">
-        <div className="text-center mb-12">
-          <h2 className="text-2xl md:text-3xl font-serif font-bold text-white mb-4">O Nosso Ambiente</h2>
-          <div className="w-16 h-1 mx-auto" style={{ backgroundColor: '#FAFAFA' }}></div>
+      {/* Categories */}
+      <section className="max-w-7xl mx-auto mt-4">
+        <CategoryBar activeCategory={activeCategory} setActiveCategory={setActiveCategory} />
+      </section>
+
+      {/* Popular Dishes */}
+      <section className="px-4 max-w-7xl mx-auto mt-2">
+        <div className="flex items-center justify-between mb-4">
+          <h2 className="text-lg font-serif font-bold text-white">Popular Dishes</h2>
+          <Link to="/menu" className="text-xs text-brand-gold flex items-center hover:underline">
+            View All <ArrowRight size={12} className="ml-1" />
+          </Link>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="h-64 rounded-lg overflow-hidden md:col-span-2">
-            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=800&auto=format&fit=crop" alt="Interior" className="w-full h-full object-cover" />
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-1 gap-4">
-            <div className="h-30 md:h-[7.5rem] rounded-lg overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=400&auto=format&fit=crop" alt="Detalhe" className="w-full h-full object-cover" />
-            </div>
-            <div className="h-30 md:h-[7.5rem] rounded-lg overflow-hidden">
-              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=400&auto=format&fit=crop" alt="Mesa" className="w-full h-full object-cover" />
-            </div>
-          </div>
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+          {popularItems.map(item => (
+            <DishCard key={item.id} item={item} />
+          ))}
+        </div>
+      </section>
+
+      {/* Promo Banner */}
+      <section className="px-4 mt-8 max-w-7xl mx-auto">
+        <div className="relative rounded-2xl overflow-hidden flex items-center bg-brand-green border border-brand-border h-40">
+           <div className="absolute right-0 top-0 bottom-0 w-1/2 sm:w-2/3">
+             <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800&auto=format&fit=crop" alt="Sobremesa" className="w-full h-full object-cover opacity-70 mask-image" />
+             <div className="absolute inset-0 bg-gradient-to-r from-brand-green via-brand-green/80 to-transparent"></div>
+           </div>
+           <div className="relative z-10 px-6 max-w-[60%]">
+             <p className="text-brand-gold text-[10px] font-bold tracking-widest uppercase mb-1">Weekend Special</p>
+             <h3 className="text-xl sm:text-2xl font-serif text-white mb-3">ENJOY 20% OFF<br/>ON ALL ORDERS</h3>
+             <Link to="/menu" className="inline-block bg-brand-gold text-black px-4 py-1.5 rounded-full text-xs font-bold">
+               ORDER NOW
+             </Link>
+           </div>
         </div>
       </section>
     </div>
