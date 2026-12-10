@@ -1,9 +1,9 @@
 import { Routes, Route } from 'react-router-dom';
-import Layout from './components/layout/Layout';
-import Home from './pages/Home';
-import Menu from './pages/Menu';
-import Booking from './pages/Booking';
-import Contact from './pages/Contact';
+import Layout from './components/layout/Layout.jsx';
+import Home from './pages/Home.jsx';
+import Menu from './pages/Menu.jsx';
+import Booking from './pages/Booking.jsx';
+import Contact from './pages/Contact.jsx';
 
 export default function App() {
   return (
