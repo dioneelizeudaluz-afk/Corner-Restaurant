@@ -27,19 +27,19 @@ export default function Home() {
           </div>
           
           <div className="relative z-10 px-6 sm:px-10 max-w-[60%] sm:max-w-sm">
-            <p className="text-brand-gold font-serif italic text-sm sm:text-base mb-1">Good Food</p>
+            <p className="text-brand-gold font-serif italic text-sm sm:text-base mb-1">Boa Comida</p>
             <h1 className="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight mb-2">
-              GOOD FOOD.<br/>GOOD MOOD.<br/>
-              <span className="text-brand-gold">GREAT MEMORIES.</span>
+              BOA COMIDA.<br/>BOM AMBIENTE.<br/>
+              <span className="text-brand-gold">OTIMAS MEMORIAS.</span>
             </h1>
             <p className="text-gray-300 text-xs sm:text-sm mb-4 hidden sm:block">
-              Fresh ingredients, unique flavors and unforgettable experiences.
+              Ingredientes frescos, sabores unicos e experiencias inesqueciveis.
             </p>
             <Link
               to="/agendar"
               className="inline-flex items-center gap-2 bg-brand-gold text-black px-5 py-2 rounded-full text-xs sm:text-sm font-bold"
             >
-              BOOK A TABLE
+              RESERVAR MESA
               <ArrowRight size={14} />
             </Link>
           </div>
@@ -54,9 +54,9 @@ export default function Home() {
       {/* Popular Dishes */}
       <section className="px-4 max-w-7xl mx-auto mt-2">
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-lg font-serif font-bold text-white">Popular Dishes</h2>
+          <h2 className="text-lg font-serif font-bold text-white">Pratos Populares</h2>
           <Link to="/menu" className="text-xs text-brand-gold flex items-center hover:underline">
-            View All <ArrowRight size={12} className="ml-1" />
+            Ver Tudo <ArrowRight size={12} className="ml-1" />
           </Link>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -74,10 +74,10 @@ export default function Home() {
              <div className="absolute inset-0 bg-gradient-to-r from-brand-green via-brand-green/80 to-transparent"></div>
            </div>
            <div className="relative z-10 px-6 max-w-[60%]">
-             <p className="text-brand-gold text-[10px] font-bold tracking-widest uppercase mb-1">Weekend Special</p>
-             <h3 className="text-xl sm:text-2xl font-serif text-white mb-3">ENJOY 20% OFF<br/>ON ALL ORDERS</h3>
+             <p className="text-brand-gold text-[10px] font-bold tracking-widest uppercase mb-1">Especial de Fim de Semana</p>
+             <h3 className="text-xl sm:text-2xl font-serif text-white mb-3">APROVEITE 20% OFF<br/>EM TODOS OS PEDIDOS</h3>
              <Link to="/menu" className="inline-block bg-brand-gold text-black px-4 py-1.5 rounded-full text-xs font-bold">
-               ORDER NOW
+               PEDIR AGORA
              </Link>
            </div>
         </div>
