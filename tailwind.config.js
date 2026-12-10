@@ -8,9 +8,11 @@ export default {
     extend: {
       colors: {
         'brand-dark': '#0A0A0A',
+        'brand-green': '#0F1A14',
         'brand-gray': '#1A1A1A',
         'brand-light': '#FAFAFA',
-        'brand-border': '#333333',
+        'brand-gold': '#C5A059',
+        'brand-border': '#2A2A2A',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
