@@ -5,9 +5,9 @@ export default function Logo({ size = 60, className = '' }) {
       style={{ width: size, height: size }}
     >
       <img 
-        src="/file_00000000ad088211bd521c42814b4896.png" 
+        src="/asset/images/file_00000000ad088211bd521c42814b4896.png" 
         alt="+258 Corner Restaurant Logo" 
-        className="w-full h-full object-contain"
+        className="w-full h-full object-contain p-1"
       />
     </div>
   );
