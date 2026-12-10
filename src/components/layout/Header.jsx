@@ -21,7 +21,7 @@ export default function Header() {
               +258 CORNER
             </span>
             <span className="text-[8px] tracking-[0.3em] text-brand-gold uppercase">
-              Restaurant
+              Restaurante
             </span>
           </Link>
           
@@ -48,7 +48,7 @@ export default function Header() {
             </div>
             <input
               type="text"
-              placeholder="Search for dishes, cuisines..."
+              placeholder="Procurar pratos, cozinhas..."
               className="w-full bg-brand-gray text-white text-sm rounded-full py-3 pl-10 pr-4 border border-brand-border focus:outline-none focus:border-brand-gold"
             />
           </div>
